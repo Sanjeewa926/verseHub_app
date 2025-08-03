@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "888069634220",
+    "project_id": "versehub-c5f27",
+    "storage_bucket": "versehub-c5f27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888069634220:android:f2eb0c1ce70c6848728709",
+        "android_client_info": {
+          "package_name": "com.sanjeewa.VerseHub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUnlRybn4CwsWnQa2msQNjqcj-WpA6rZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888069634220:android:746377a096d31570728709",
+        "android_client_info": {
+          "package_name": "com.sanjeewa.versehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUnlRybn4CwsWnQa2msQNjqcj-WpA6rZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
